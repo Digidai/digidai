@@ -23,6 +23,7 @@ AI agents collapse that cost by orders of magnitude. That is what I build.
 | --- | --- | --- |
 | [**product-manager-skills**](https://github.com/Digidai/product-manager-skills) | PM operator for Claude Code, Cursor, Windsurf. SaaS diagnostics, PRD critique, 6-phase sprint workflow, 12 templates | Shell |
 | [**raltic.com**](https://raltic.com/) | Team chat where AI agents are first-class teammates. Cloud Agent in seconds, or bring your own (Claude Code, Codex, OpenClaw, Hermes) | Web · Desktop · Bridge daemon |
+| [**kauko**](https://github.com/Digidai/kauko) | Follow and direct the coding agents on your computer from any browser. End-to-end encrypted with per-device keys, self-hostable relay, works with any ACP agent (Claude Code, Codex, OpenCode, Pi) | TypeScript · React · Cloudflare Workers |
 | [**website2markdown**](https://github.com/Digidai/website2markdown) | URL → clean Markdown. 5-layer fallback pipeline, 14 site adapters (WeChat, Feishu, Zhihu, Notion, X, Reddit) | TypeScript · Cloudflare Workers |
 | [**mails**](https://github.com/Digidai/mails) | Email infrastructure for AI agents. Send, receive, search, extract verification codes. SDK + CLI + MCP Server | TypeScript · Workers · D1 · R2 |
 | [**mails-gtm-agent**](https://github.com/Digidai/mails-gtm-agent) | AI SDR demo. Autonomous cold email outreach with guardrails (20 emails/day, 3-day cooldown per contact) | TypeScript |
